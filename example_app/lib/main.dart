@@ -10,8 +10,8 @@ void main() {
   UpdateChecker.configure(
     const UpdateConfig(
       // Replace with your real IDs when testing against live stores.
-      androidPackageName: 'com.example.myapp',
-      iosAppId: '123456789',
+      androidPackageName: 'com.kegel.training.men.health.exercise',
+      iosAppId: '6749843035',
       debugMode: true, // prints internal logs to console
       checkInterval: Duration.zero, // always check (good for demo)
     ),
