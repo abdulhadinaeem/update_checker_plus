@@ -1,0 +1,14 @@
+# Build artifacts — never publish these
+build/
+
+# IDE and tool directories
+.dart_tool/
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage and analysis output
+coverage/

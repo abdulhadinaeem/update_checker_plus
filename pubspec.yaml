@@ -1,0 +1,49 @@
+name: update_checker_plus
+description: >-
+  The most powerful, developer-friendly app update checker for Flutter.
+  Supports Play Store, App Store, Firebase Remote Config, Supabase, Appwrite,
+  force updates, maintenance mode, beautiful adaptive dialogs, in-app updates,
+  and much more — with a one-line API.
+version: 1.0.0
+homepage: https://github.com/your-org/update_checker_plus
+repository: https://github.com/your-org/update_checker_plus
+issue_tracker: https://github.com/your-org/update_checker_plus/issues
+documentation: https://pub.dev/documentation/update_checker_plus/latest/
+
+topics:
+  - update
+  - in-app-update
+  - version-check
+  - remote-config
+  - play-store
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP client
+  http: ^1.2.1
+
+  # Shared preferences for caching/persistence
+  shared_preferences: ^2.2.3
+
+  # Package info
+  package_info_plus: ^8.0.0
+
+  # URL launcher for store links
+  url_launcher: ^6.3.0
+
+  # Connectivity check
+  connectivity_plus: ^6.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  # No assets required by default

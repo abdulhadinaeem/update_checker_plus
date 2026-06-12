@@ -1,0 +1,31 @@
+# Dart / Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+
+# Build artifacts
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+
+# Pub cache
+.pub-cache/
+.pub/
+
+# Example app lock file (not needed in source)
+example/pubspec.lock
+example/.dart_tool/
+example/.flutter-plugins
+example/.flutter-plugins-dependencies
