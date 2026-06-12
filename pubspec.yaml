@@ -5,9 +5,9 @@ description: >-
   force updates, maintenance mode, beautiful adaptive dialogs, in-app updates,
   and much more — with a one-line API.
 version: 1.0.0
-homepage: https://github.com/your-org/update_checker_plus
-repository: https://github.com/your-org/update_checker_plus
-issue_tracker: https://github.com/your-org/update_checker_plus/issues
+homepage: https://github.com/abdulhadinaeem/update_checker_plus
+repository: https://github.com/abdulhadinaeem/update_checker_plus
+issue_tracker: https://github.com/abdulhadinaeem/update_checker_plus/issues
 documentation: https://pub.dev/documentation/update_checker_plus/latest/
 
 topics:

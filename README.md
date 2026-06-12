@@ -6,7 +6,6 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Flutter](https://img.shields.io/badge/Flutter-%E2%89%A53.19-02569B?logo=flutter)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-%E2%89%A53.3-0175C2?logo=dart)](https://dart.dev)
-
 **The most powerful, developer-friendly app update checker for Flutter.**
 
 One-line integration. Remote-controlled from any backend. Beautiful Material 3 + Cupertino adaptive UI. Force update, maintenance mode, staged rollouts, and full i18n — all out of the box.
